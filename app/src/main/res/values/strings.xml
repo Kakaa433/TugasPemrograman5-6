@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">ViewPageProject</string>
+    <string name="spain"> Spain</string>
+    <string name="new_york"> New York</string>
+    <string name="tokyo"> Tokyo</string>
+    <string name="switzerland"> Switzerland</string>
+    <string name="singapore"> Singapore</string>
+    <string name="paris"> Paris</string>
+    <string name="balekambang"> Pantai Balekambang</string>
+    <string name="bromo"> Bromo</string>
+    <string name="goacina"> Goa Cina</string>
+    <string name="hawai"> Hawai Waterpark</string>
+    <string name="jodipan"> Jodipan</string>
+    <string name="merak"> Pantai Kondang Merak</string>
+    <string name="sempu"> Pulau Sempu</string>
+    <string name="sendangbiru"> Pantai Sendang Biru</string>
+    <string name="sumbermaron"> Sumber Maron</string>
+    <string name="telukasmara"> Pantai Teluk Asmara</string>
+</resources>
